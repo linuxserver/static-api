@@ -1,17 +1,17 @@
 {
  "github": {
   "ok": true,
-  "checked_at": "2026-12-10T19:47:46.982Z",
-  "fetched_at": "2026-12-10T19:48:30.811Z"
+  "checked_at": "2026-12-11T20:58:55.205Z",
+  "fetched_at": "2026-12-11T20:59:32.752Z"
  },
  "scarf": {
   "ok": false,
-  "checked_at": "2026-12-10T19:47:46.983Z",
+  "checked_at": "2026-12-11T20:58:55.206Z",
   "error": "SCARF_TOKEN is not set"
  },
  "dockerhub": {
   "ok": true,
-  "checked_at": "2026-12-10T19:48:30.811Z",
-  "fetched_at": "2026-12-10T19:49:33.844Z"
+  "checked_at": "2026-12-11T20:59:32.752Z",
+  "fetched_at": "2026-12-11T21:00:38.492Z"
  }
 }
